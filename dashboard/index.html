@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Analysis Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            padding: 20px;
+        }
+        h1 {
+            color: #38bdf8;
+        }
+        .card {
+            background: #020617;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .phishing {
+            color: #ef4444;
+            font-weight: bold;
+        }
+        .suspicious {
+            color: #facc15;
+            font-weight: bold;
+        }
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🛡️ Phishing Analysis Dashboard</h1>
+
+<input type="file" id="fileInput">
+
+<div id="content"></div>
+
+<script>
+document.getElementById("fileInput").addEventListener("change", function () {
+    const file = this.files[0];
+    const reader = new FileReader();
+
+    reader.onload = function (e) {
+        const data = JSON.parse(e.target.result);
+        renderDashboard(data);
+    };
+
+    reader.readAsText(file);
+});
+
+function renderDashboard(data) {
+    let verdictClass = data.verdict === "PHISHING" ? "phishing" : "suspicious";
+
+    let html = `
+        <div class="card">
+            <h2>Verdict:
+                <span class="${verdictClass}">${data.verdict}</span>
+            </h2>
+        </div>
+
+        <div class="card">
+            <h3>Malicious Domains</h3>
+            <ul>${data.malicious_domains.map(d => `<li>${d}</li>`).join("") || "<li>None</li>"}</ul>
+        </div>
+
+        <div class="card">
+            <h3>Suspicious IPs</h3>
+            <ul>${data.suspicious_ips.map(ip => `<li>${ip}</li>`).join("") || "<li>None</li>"}</ul>
+        </div>
+
+        <div class="card">
+            <h3>Authentication Issues</h3>
+            <ul>${data.authentication_issues.map(a => `<li>${a}</li>`).join("") || "<li>None</li>"}</ul>
+        </div>
+
+        <div class="card">
+            <h3>URLs</h3>
+            ${data.urls.map(u => `
+                <p><strong>${u.url}</strong><br>
+                Reputation: ${u.reputation}<br>
+                ${u.reasons.map(r => `- ${r}`).join("<br>")}
+                </p>
+            `).join("")}
+        </div>
+    `;
+
+    document.getElementById("content").innerHTML = html;
+}
+</script>
+
+</body>
+</html>

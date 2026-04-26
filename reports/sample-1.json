@@ -1,0 +1,43 @@
+{
+    "verdict": "PHISHING",
+    "malicious_domains": [
+        "blog1seguimentmydomaine2bra.me"
+    ],
+    "suspicious_ips": [
+        "137.184.34.4"
+    ],
+    "authentication_issues": [
+        "SPF: Failed",
+        "DKIM: Missing or Failed",
+        "DMARC: Failed"
+    ],
+    "urls": [
+        {
+            "url": "https://blog1seguimentmydomaine2bra.me/",
+            "reputation": "Suspicious",
+            "reasons": [
+                "Suspicious TLD detected (.me)"
+            ]
+        },
+        {
+            "url": "https://fonts.gstatic.com",
+            "reputation": "Benign",
+            "reasons": []
+        },
+        {
+            "url": "https://fonts.googleapis.com/css2?family=Signika:wght@300;500;700&amp;display=swap",
+            "reputation": "Suspicious",
+            "reasons": [
+                "URL length is unusually long"
+            ]
+        },
+        {
+            "url": "https://blog1seguimentmydomaine2bra.me/",
+            "reputation": "Suspicious",
+            "reasons": [
+                "Suspicious TLD detected (.me)"
+            ]
+        }
+    ],
+    "attachments": []
+}

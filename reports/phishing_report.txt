@@ -1,0 +1,78 @@
+PHISHING ANALYSIS REPORT
+==================================================
+
+[HEADERS]
+Received: by ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06 (Postfix, from userid 0)	id 39DEA3F725; Tue, 19 Sep 2023 18:35:49 +0000 (UTC)
+Authentication-Results: spf=temperror (sender IP is 137.184.34.4) smtp.mailfrom=ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06; dkim=none (message not signed) header.d=none;dmarc=temperror action=none header.from=atendimento.com.br;compauth=fail reason=001
+Received-SPF: TempError (protection.outlook.com: error in processing during lookup of ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06: DNS Timeout)
+X-IncomingTopHeaderMarker:  OriginalChecksum:3B61F64750F88C5569DF38A496B2374685F23D8BC662A6A19B6823B2F6745D54;UpperCasedChecksum:62071BC7A7CF5B0844A7B406B0E9EFCDAA2CB94988E687CF8C56555AD4B52D30;SizeAsReceived:544;Count:9
+Content-type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: base64
+Subject: CLIENTE PRIME - BRADESCO LIVELO: Seu cartão tem 92.990 pontos LIVELO expirando hoje!
+From: BANCO DO BRADESCO LIVELO <banco.bradesco@atendimento.com.br>
+To: phishing@pot
+Message-Id: <20230919183549.39DEA3F725@ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06>
+Date: Tue, 19 Sep 2023 18:35:49 +0000
+X-IncomingHeaderCount: 9
+Return-Path: root@ubuntu-s-1vcpu-1gb-35gb-intel-sfo3-06
+X-MS-Exchange-Organization-ExpirationStartTime: 19 Sep 2023 18:36:44.2236 (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id:  b9106deb-bd54-4815-e5c9-08dbb93f5fab
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic:  BN8NAM11FT066:EE_|SA3PR19MB7370:EE_|MN0PR19MB6312:EE_
+X-MS-Exchange-Organization-AuthSource:  BN8NAM11FT066.eop-nam11.prod.protection.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 9/19/2023 6:25:15 PM
+X-MS-Office365-Filtering-Correlation-Id: b9106deb-bd54-4815-e5c9-08dbb93f5fab
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 137.184.34.4
+X-SID-PRA: BANCO.BRADESCO@ATENDIMENTO.COM.BR
+X-SID-Result: NONE
+X-MS-Exchange-Organization-PCL: 2
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: BCL:9;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 19 Sep 2023 18:36:44.1298 (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: b9106deb-bd54-4815-e5c9-08dbb93f5fab
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource:  BN8NAM11FT066.eop-nam11.prod.protection.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg:  00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SA3PR19MB7370
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.6179349
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.6792.025
+X-Microsoft-Antispam-Mailbox-Delivery: 	wl:1;pcwl:1;ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:I;OFR:TrustedSenderList;ENG:(5062000305)(920221119095)(90000117)(920221120095)(91040095)(9050020)(9075021)(9100341)(944500132)(2008001134)(4810010)(4910033)(9610028)(9560006)(10180021)(9439006)(9310011)(9220031)(120001);
+X-Message-Info: 	qZelhIiYnPlgo3oeAkqKQrb/Je8fpvpPmRGjYwLej8PYXc5p/l16IG5I8gDUPoij+JWSvja0BAMLtkgrOcbx5zEN7V98T2UZUZs4k8BX/DcDfI7QJ0t2aouiqx4ENvkR1M3sDKP/XN09+50x9Rxi6onUtDV4eqq36VUi2qAa0zCzkJwjdl3Y9DzNE1OkaWjrHAizeUyMZ/UtK/Pz9zhA2A==
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MTtHRD0yO1NDTD0tMQ==
+X-Microsoft-Antispam-Message-Info: 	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
+MIME-Version: 1.0
+
+[URLS]
+https://blog1seguimentmydomaine2bra.me/
+https://fonts.gstatic.com
+https://fonts.googleapis.com/css2?family=Signika:wght@300;500;700&amp;display=swap
+https://blog1seguimentmydomaine2bra.me/
+
+[ATTACHMENTS]
+No attachments found
+
+[IOC SUMMARY]
+
+Malicious Domains:
+- blog1seguimentmydomaine2bra.me
+
+Suspicious IPs:
+- 137.184.34.4
+
+Authentication Issues:
+- SPF: Failed
+- DKIM: Missing or Failed
+- DMARC: Failed
+
+Verdict:
+PHISHING
